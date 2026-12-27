@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Doctors - Smart Hospital</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        🏥 Smart Hospital
+    </div>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="hospitals.html">Hospitals</a>
+
+        <a href="doctors.html">Doctors</a>
+
+        <a href="departments.html">Departments</a>
+
+        <a href="appointments.html">Appointments</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+</header>
+
+
+<section class="section">
+
+    <h1>👨‍⚕️ Find Doctors</h1>
+
+    <p>
+        View doctors, qualifications, departments,
+        experience and consultation timings.
+    </p>
+
+</section>
+
+
+<section class="section">
+
+    <div class="search-box">
+
+        <h2>🔎 Search Doctors</h2>
+
+        <p>
+            Search by doctor name, department or location.
+        </p>
+
+        <br>
+
+        <input
+            type="text"
+            id="doctorSearch"
+            placeholder="Example: Cardiology, Chennai, Arun">
+
+        <button onclick="searchDoctors()">
+            🔎 Search
+        </button>
+
+        <p id="doctorMessage"></p>
+
+    </div>
+
+</section>
+
+
+<section class="section">
+
+    <h2>👨‍⚕️ Available Doctors</h2>
+
+    <div class="cards">
+
+
+        <!-- DOCTOR 1 -->
+
+        <div class="card doctor-card">
+
+            <h3>👨‍⚕️ Dr. Arun Kumar</h3>
+
+            <p>🎓 MBBS, MD</p>
+
+            <p>🩺 General Medicine</p>
+
+            <p>🏥 ABC Multispeciality Hospital</p>
+
+            <p>📍 Chennai, Tamil Nadu</p>
+
+            <p>💼 Experience: 8 years</p>
+
+            <p>💰 Consultation Fee: ₹500</p>
+
+            <p>📅 Monday - Friday</p>
+
+            <p>🕐 9:00 AM - 1:00 PM</p>
+
+            <br>
+
+            <a href="appointments.html" class="btn">
+                📅 Book Appointment
+            </a>
+
+        </div>
+
+
+        <!-- DOCTOR 2 -->
+
+        <div class="card doctor-card">
+
+            <h3>👩‍⚕️ Dr. Priya Sharma</h3>
+
+            <p>🎓 MBBS, MD, DM</p>
+
+            <p>❤️ Cardiology</p>
+
+            <p>🏥 ABC Multispeciality Hospital</p>
+
+            <p>📍 Chennai, Tamil Nadu</p>
+
+            <p>💼 Experience: 10 years</p>
+
+            <p>💰 Consultation Fee: ₹800</p>
+
+            <p>📅 Monday - Saturday</p>
+
+            <p>🕐 10:00 AM - 2:00 PM</p>
+
+            <br>
+
+            <a href="appointments.html" class="btn">
+                📅 Book Appointment
+            </a>
+
+        </div>
+
+
+        <!-- DOCTOR 3 -->
+
+        <div class="card doctor-card">
+
+            <h3>👨‍⚕️ Dr. Rahul Das</h3>
+
+            <p>🎓 MBBS, MS</p>
+
+            <p>🦴 Orthopedics</p>
+
+            <p>🏥 ABC Multispeciality Hospital</p>
+
+            <p>📍 Chennai, Tamil Nadu</p>
+
+            <p>💼 Experience: 7 years</p>
+
+            <p>💰 Consultation Fee: ₹600</p>
+
+            <p>📅 Monday - Friday</p>
+
+            <p>🕐 2:00 PM - 6:00 PM</p>
+
+            <br>
+
+            <a href="appointments.html" class="btn">
+                📅 Book Appointment
+            </a>
+
+        </div>
+
+
+        <!-- DOCTOR 4 -->
+
+        <div class="card doctor-card">
+
+            <h3>👩‍⚕️ Dr. Meena Devi</h3>
+
+            <p>🎓 MBBS, MD</p>
+
+            <p>👶 Pediatrics</p>
+
+            <p>🏥 City Care Hospital</p>
+
+            <p>📍 Madurai, Tamil Nadu</p>
+
+            <p>💼 Experience: 9 years</p>
+
+            <p>💰 Consultation Fee: ₹550</p>
+
+            <p>📅 Monday - Saturday</p>
+
+            <p>🕐 9:00 AM - 1:00 PM</p>
+
+            <br>
+
+            <a href="appointments.html" class="btn">
+                📅 Book Appointment
+            </a>
+
+        </div>
+
+
+        <!-- DOCTOR 5 -->
+
+        <div class="card doctor-card">
+
+            <h3>👨‍⚕️ Dr. Karthik Rao</h3>
+
+            <p>🎓 MBBS, MD, DM</p>
+
+            <p>🧠 Neurology</p>
+
+            <p>🏥 City Care Hospital</p>
+
+            <p>📍 Madurai, Tamil Nadu</p>
+
+            <p>💼 Experience: 12 years</p>
+
+            <p>💰 Consultation Fee: ₹900</p>
+
+            <p>📅 Monday - Friday</p>
+
+            <p>🕐 10:00 AM - 3:00 PM</p>
+
+            <br>
+
+            <a href="appointments.html" class="btn">
+                📅 Book Appointment
+            </a>
+
+        </div>
+
+
+        <!-- DOCTOR 6 -->
+
+        <div class="card doctor-card">
+
+            <h3>👩‍⚕️ Dr. Anitha Rani</h3>
+
+            <p>🎓 MBBS, MD</p>
+
+            <p>🩺 Dermatology</p>
+
+            <p>🏥 Government General Hospital</p>
+
+            <p>📍 Pudukkottai, Tamil Nadu</p>
+
+            <p>💼 Experience: 6 years</p>
+
+            <p>💰 Consultation Fee: ₹400</p>
+
+            <p>📅 Monday - Saturday</p>
+
+            <p>🕐 11:00 AM - 3:00 PM</p>
+
+            <br>
+
+            <a href="appointments.html" class="btn">
+                📅 Book Appointment
+            </a>
+
+        </div>
+
+
+        <!-- DOCTOR 7 -->
+
+        <div class="card doctor-card">
+
+            <h3>👨‍⚕️ Dr. Suresh Kumar</h3>
+
+            <p>🎓 MBBS, MS</p>
+
+            <p>🦴 Orthopedics</p>
+
+            <p>🏥 Government General Hospital</p>
+
+            <p>📍 Pudukkottai, Tamil Nadu</p>
+
+            <p>💼 Experience: 11 years</p>
+
+            <p>💰 Consultation Fee: ₹500</p>
+
+            <p>📅 Monday - Friday</p>
+
+            <p>🕐 2:00 PM - 6:00 PM</p>
+
+            <br>
+
+            <a href="appointments.html" class="btn">
+                📅 Book Appointment
+            </a>
+
+        </div>
+
+
+        <!-- DOCTOR 8 -->
+
+        <div class="card doctor-card">
+
+            <h3>👩‍⚕️ Dr. Lakshmi Priya</h3>
+
+            <p>🎓 MBBS, MD</p>
+
+            <p>❤️ Cardiology</p>
+
+            <p>🏥 Sunshine Medical Centre</p>
+
+            <p>📍 Trichy, Tamil Nadu</p>
+
+            <p>💼 Experience: 10 years</p>
+
+            <p>💰 Consultation Fee: ₹750</p>
+
+            <p>📅 Monday - Saturday</p>
+
+            <p>🕐 9:30 AM - 1:30 PM</p>
+
+            <br>
+
+            <a href="appointments.html" class="btn">
+                📅 Book Appointment
+            </a>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<section class="section">
+
+    <div class="card">
+
+        <h2>📌 Doctor Information</h2>
+
+        <p>
+            Doctor information displayed on this website
+            is sample data created for an academic project.
+        </p>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <h3>
+        🏥 Smart Hospital Management System
+    </h3>
+
+    <p>
+        Academic Project Demo — Sample Data Only
+    </p>
+
+    <p>
+        © 2026 Smart Hospital Management System
+    </p>
+
+</footer>
+
+
+<script>
+
+function searchDoctors() {
+
+    let search =
+        document.getElementById("doctorSearch")
+        .value
+        .toLowerCase()
+        .trim();
+
+    let doctors =
+        document.querySelectorAll(".doctor-card");
+
+    let message =
+        document.getElementById("doctorMessage");
+
+    let found = false;
+
+
+    doctors.forEach(function(doctor) {
+
+        let text =
+            doctor.innerText.toLowerCase();
+
+        if (
+            search === "" ||
+            text.includes(search)
+        ) {
+
+            doctor.style.display = "block";
+
+            found = true;
+
+        } else {
+
+            doctor.style.display = "none";
+
+        }
+
+    });
+
+
+    if (search === "") {
+
+        message.innerText =
+            "Showing all doctors.";
+
+    }
+
+    else if (found) {
+
+        message.innerText =
+            "✅ Doctors found for: " + search;
+
+    }
+
+    else {
+
+        message.innerText =
+            "❌ No doctors found for: " + search;
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>

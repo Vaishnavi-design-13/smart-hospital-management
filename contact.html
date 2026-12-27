@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact - Smart Hospital</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+            🏥 Smart Hospital
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="hospitals.html">Hospitals</a>
+
+            <a href="doctors.html">Doctors</a>
+
+            <a href="departments.html">Departments</a>
+
+            <a href="appointments.html">Appointments</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTACT TITLE -->
+
+    <section class="section">
+
+        <h1>📞 Contact Us</h1>
+
+        <p>
+            Contact information for the Smart Hospital
+            Management System.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT INFORMATION -->
+
+    <section class="section">
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>🏥 Project Office</h3>
+
+                <p>
+                    Smart Hospital Management System
+                </p>
+
+                <p>
+                    Academic Project Demo
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>📞 Phone</h3>
+
+                <p>+91 90000 10000</p>
+
+                <p>Monday - Saturday</p>
+
+                <p>9:00 AM - 6:00 PM</p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>📧 Email</h3>
+
+                <p>
+                    info@smarthospital.test
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>📍 Location</h3>
+
+                <p>
+                    Tamil Nadu, India
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT FORM -->
+
+    <section class="section">
+
+        <div class="form-container">
+
+            <h2>Send Us a Message</h2>
+
+
+            <label for="name">
+                Your Name
+            </label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+            >
+
+
+            <label for="email">
+                Email Address
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+            >
+
+
+            <label for="phone">
+                Phone Number
+            </label>
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter phone number"
+            >
+
+
+            <label for="message">
+                Message
+            </label>
+
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Enter your message"
+            ></textarea>
+
+
+            <br>
+
+
+            <button onclick="sendMessage()">
+                📤 Send Message
+            </button>
+
+
+            <p id="result"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECT NOTICE -->
+
+    <section class="section">
+
+        <div class="card">
+
+            <h2>⚠️ Project Notice</h2>
+
+            <p>
+                This website is an academic Community
+                Service Project demonstration.
+                The hospital, doctor and appointment
+                information currently displayed is
+                sample data.
+            </p>
+
+            <br>
+
+            <p>
+                For real medical emergencies, contact
+                your local emergency service or visit
+                the nearest emergency department.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>
+            🏥 Smart Hospital Management System
+        </h3>
+
+        <br>
+
+        <p>
+            Academic Project Demo — Sample Data Only
+        </p>
+
+        <br>
+
+        <p>
+            © 2026 Smart Hospital Management System
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function sendMessage() {
+
+            let name =
+                document.getElementById("name").value.trim();
+
+            let email =
+                document.getElementById("email").value.trim();
+
+            let message =
+                document.getElementById("message").value.trim();
+
+            let result =
+                document.getElementById("result");
+
+
+            if (
+                name === "" ||
+                email === "" ||
+                message === ""
+            ) {
+
+                result.innerHTML =
+                    "❌ Please fill in your name, email and message.";
+
+                return;
+
+            }
+
+
+            result.innerHTML =
+                "✅ Thank you, "
+                + name
+                + "! Your message has been submitted successfully.";
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>

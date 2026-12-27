@@ -1,0 +1,513 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Departments - Smart Hospital</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+            🏥 Smart Hospital
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="hospitals.html">Hospitals</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="departments.html">Departments</a>
+            <a href="appointments.html">Appointments</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- PAGE TITLE -->
+
+    <section class="section">
+
+        <h1>🩺 Hospital Departments</h1>
+
+        <p>
+            Explore different medical departments,
+            services and doctors available in hospitals.
+        </p>
+
+    </section>
+
+
+    <!-- SEARCH -->
+
+    <section class="section">
+
+        <div class="search-box">
+
+            <h2>🔎 Search Departments</h2>
+
+            <p>
+                Search by department name or hospital location.
+            </p>
+
+            <br>
+
+            <input
+                type="text"
+                id="departmentSearch"
+                placeholder="Example: Cardiology, Neurology, Chennai">
+
+            <button onclick="searchDepartments()">
+                🔎 Search
+            </button>
+
+            <p id="searchMessage"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- DEPARTMENTS -->
+
+    <section class="section">
+
+        <h2>🩺 Available Departments</h2>
+
+        <div class="cards" id="departmentList">
+
+
+            <!-- CARDIOLOGY -->
+
+            <div class="card department-card">
+
+                <h3>❤️ Cardiology</h3>
+
+                <p>
+                    Specialized healthcare for heart
+                    and cardiovascular conditions.
+                </p>
+
+                <p>
+                    🏥 ABC Multispeciality Hospital
+                </p>
+
+                <p>
+                    📍 Chennai, Tamil Nadu
+                </p>
+
+                <p>
+                    👨‍⚕️ Doctors Available
+                </p>
+
+                <br>
+
+                <a href="doctors.html" class="btn">
+                    View Doctors
+                </a>
+
+            </div>
+
+
+            <!-- ORTHOPEDICS -->
+
+            <div class="card department-card">
+
+                <h3>🦴 Orthopedics</h3>
+
+                <p>
+                    Treatment and consultation for
+                    bones, joints and muscles.
+                </p>
+
+                <p>
+                    🏥 ABC Multispeciality Hospital
+                </p>
+
+                <p>
+                    📍 Chennai, Tamil Nadu
+                </p>
+
+                <p>
+                    👨‍⚕️ Doctors Available
+                </p>
+
+                <br>
+
+                <a href="doctors.html" class="btn">
+                    View Doctors
+                </a>
+
+            </div>
+
+
+            <!-- PEDIATRICS -->
+
+            <div class="card department-card">
+
+                <h3>👶 Pediatrics</h3>
+
+                <p>
+                    Healthcare services for infants,
+                    children and teenagers.
+                </p>
+
+                <p>
+                    🏥 City Care Hospital
+                </p>
+
+                <p>
+                    📍 Madurai, Tamil Nadu
+                </p>
+
+                <p>
+                    👨‍⚕️ Doctors Available
+                </p>
+
+                <br>
+
+                <a href="doctors.html" class="btn">
+                    View Doctors
+                </a>
+
+            </div>
+
+
+            <!-- NEUROLOGY -->
+
+            <div class="card department-card">
+
+                <h3>🧠 Neurology</h3>
+
+                <p>
+                    Healthcare services for the brain,
+                    nerves and nervous system.
+                </p>
+
+                <p>
+                    🏥 Sunshine Medical Centre
+                </p>
+
+                <p>
+                    📍 Trichy, Tamil Nadu
+                </p>
+
+                <p>
+                    👨‍⚕️ Doctors Available
+                </p>
+
+                <br>
+
+                <a href="doctors.html" class="btn">
+                    View Doctors
+                </a>
+
+            </div>
+
+
+            <!-- GENERAL MEDICINE -->
+
+            <div class="card department-card">
+
+                <h3>🩺 General Medicine</h3>
+
+                <p>
+                    General medical consultation,
+                    diagnosis and healthcare services.
+                </p>
+
+                <p>
+                    🏥 ABC Multispeciality Hospital
+                </p>
+
+                <p>
+                    📍 Chennai, Tamil Nadu
+                </p>
+
+                <p>
+                    👨‍⚕️ Doctors Available
+                </p>
+
+                <br>
+
+                <a href="doctors.html" class="btn">
+                    View Doctors
+                </a>
+
+            </div>
+
+
+            <!-- OPHTHALMOLOGY -->
+
+            <div class="card department-card">
+
+                <h3>👁️ Ophthalmology</h3>
+
+                <p>
+                    Eye examination, diagnosis and
+                    eye healthcare services.
+                </p>
+
+                <p>
+                    🏥 Sunshine Medical Centre
+                </p>
+
+                <p>
+                    📍 Trichy, Tamil Nadu
+                </p>
+
+                <p>
+                    👨‍⚕️ Doctors Available
+                </p>
+
+                <br>
+
+                <a href="doctors.html" class="btn">
+                    View Doctors
+                </a>
+
+            </div>
+
+
+            <!-- DERMATOLOGY -->
+
+            <div class="card department-card">
+
+                <h3>🧴 Dermatology</h3>
+
+                <p>
+                    Healthcare services for skin,
+                    hair and nails.
+                </p>
+
+                <p>
+                    🏥 City Care Hospital
+                </p>
+
+                <p>
+                    📍 Madurai, Tamil Nadu
+                </p>
+
+                <p>
+                    👨‍⚕️ Doctors Available
+                </p>
+
+                <br>
+
+                <a href="doctors.html" class="btn">
+                    View Doctors
+                </a>
+
+            </div>
+
+
+            <!-- ENT -->
+
+            <div class="card department-card">
+
+                <h3>👂 ENT</h3>
+
+                <p>
+                    Ear, nose and throat examination
+                    and treatment services.
+                </p>
+
+                <p>
+                    🏥 City Care Hospital
+                </p>
+
+                <p>
+                    📍 Madurai, Tamil Nadu
+                </p>
+
+                <p>
+                    👨‍⚕️ Doctors Available
+                </p>
+
+                <br>
+
+                <a href="doctors.html" class="btn">
+                    View Doctors
+                </a>
+
+            </div>
+
+
+            <!-- GYNECOLOGY -->
+
+            <div class="card department-card">
+
+                <h3>👩‍⚕️ Gynecology</h3>
+
+                <p>
+                    Women's healthcare and
+                    gynecological services.
+                </p>
+
+                <p>
+                    🏥 Sunshine Medical Centre
+                </p>
+
+                <p>
+                    📍 Trichy, Tamil Nadu
+                </p>
+
+                <p>
+                    👨‍⚕️ Doctors Available
+                </p>
+
+                <br>
+
+                <a href="doctors.html" class="btn">
+                    View Doctors
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INFORMATION -->
+
+    <section class="section">
+
+        <div class="card">
+
+            <h2>📌 Department Information</h2>
+
+            <p>
+                Department information displayed on this
+                website is sample data created for an
+                academic Community Service Project.
+            </p>
+
+            <br>
+
+            <p>
+                Select a department to explore available
+                doctors and appointment information.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- APPOINTMENT -->
+
+    <section class="section">
+
+        <h2>📅 Need an Appointment?</h2>
+
+        <p>
+            Select a hospital, department, doctor,
+            date and available appointment time.
+        </p>
+
+        <br>
+
+        <a href="appointments.html" class="btn">
+            📅 Book Appointment
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>
+            🏥 Smart Hospital Management System
+        </h3>
+
+        <p>
+            Academic Project Demo — Sample Data Only
+        </p>
+
+        <p>
+            © 2026 Smart Hospital Management System
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function searchDepartments() {
+
+            let input =
+                document.getElementById("departmentSearch")
+                .value
+                .toLowerCase()
+                .trim();
+
+            let departments =
+                document.querySelectorAll(".department-card");
+
+            let found = 0;
+
+            departments.forEach(function(card) {
+
+                let text =
+                    card.innerText.toLowerCase();
+
+                if (input === "" || text.includes(input)) {
+
+                    card.style.display = "block";
+                    found++;
+
+                } else {
+
+                    card.style.display = "none";
+
+                }
+
+            });
+
+
+            let message =
+                document.getElementById("searchMessage");
+
+
+            if (input === "") {
+
+                message.innerHTML =
+                    "Showing all departments.";
+
+            } else if (found > 0) {
+
+                message.innerHTML =
+                    "✅ Departments found for: <strong>"
+                    + input
+                    + "</strong>";
+
+            } else {
+
+                message.innerHTML =
+                    "❌ No departments found for: <strong>"
+                    + input
+                    + "</strong>";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>

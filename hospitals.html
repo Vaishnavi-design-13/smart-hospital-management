@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hospitals - Smart Hospital</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        🏥 Smart Hospital
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="hospitals.html">Hospitals</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="departments.html">Departments</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- PAGE INTRODUCTION -->
+
+<section class="section">
+
+    <h1>🏥 Find Hospitals</h1>
+
+    <p>
+        Search and explore hospitals available
+        in different locations.
+    </p>
+
+</section>
+
+
+<!-- SEARCH SECTION -->
+
+<section class="section">
+
+    <div class="search-box">
+
+        <h2>📍 Search Hospitals Near You</h2>
+
+        <p>
+            Enter your city, town, area or PIN code.
+        </p>
+
+        <br>
+
+        <input
+            type="text"
+            id="hospitalSearch"
+            placeholder="Example: Srivilliputhur, Madurai, 626125">
+
+        <button onclick="searchHospitals()">
+            🔎 Search Hospitals
+        </button>
+
+        <p id="searchMessage"></p>
+
+    </div>
+
+</section>
+
+
+<!-- HOSPITALS -->
+
+<section class="section">
+
+    <h2>🏥 Available Hospitals</h2>
+
+    <p>
+        Hospitals listed below are real hospital names.
+        Basic information is displayed for academic demonstration.
+    </p>
+
+    <div class="cards">
+
+
+        <!-- HOSPITAL 1 -->
+
+        <div class="card hospital-card">
+
+            <h3>🏥 Srivilliputhur Government Hospital</h3>
+
+            <p>
+                📍 Hospital Chowk, Srivilliputhur,
+                Tamil Nadu - 626125
+            </p>
+
+            <p>
+                🏛️ Government Hospital
+            </p>
+
+            <p>
+                📞 04563-260220
+            </p>
+
+            <p>
+                📌 Srivilliputhur, Tamil Nadu
+            </p>
+
+            <p>
+                ℹ️ Basic hospital information
+            </p>
+
+            <br>
+
+            <a href="hospital-details.html" class="btn">
+                View Hospital
+            </a>
+
+            <a href="appointments.html" class="btn">
+                📅 Book Appointment
+            </a>
+
+        </div>
+
+
+        <!-- HOSPITAL 2 -->
+
+        <div class="card hospital-card">
+
+            <h3>🏥 Raja Hospital</h3>
+
+            <p>
+                📍 30-A, North Car Street,
+                Srivilliputhur, Tamil Nadu - 626125
+            </p>
+
+            <p>
+                🏥 Hospital
+            </p>
+
+            <p>
+                📞 04563-260611
+            </p>
+
+            <p>
+                🩺 General Medicine, General Surgery,
+                Gynaecology, Orthopaedics, ENT and more
+            </p>
+
+            <p>
+                ℹ️ Basic hospital information
+            </p>
+
+            <br>
+
+            <a href="hospital-details.html" class="btn">
+                View Hospital
+            </a>
+
+            <a href="appointments.html" class="btn">
+                📅 Book Appointment
+            </a>
+
+        </div>
+
+
+        <!-- HOSPITAL 3 -->
+
+        <div class="card hospital-card">
+
+            <h3>🏥 Anu Hospital</h3>
+
+            <p>
+                📍 48/44, Valaikulam Single Street,
+                Mangapuram, Srivilliputhur,
+                Tamil Nadu - 626125
+            </p>
+
+            <p>
+                🏥 Hospital
+            </p>
+
+            <p>
+                📞 9894207451
+            </p>
+
+            <p>
+                📍 Mangapuram, Srivilliputhur
+            </p>
+
+            <p>
+                ℹ️ Basic hospital information
+            </p>
+
+            <br>
+
+            <a href="hospital-details.html" class="btn">
+                View Hospital
+            </a>
+
+            <a href="appointments.html" class="btn">
+                📅 Book Appointment
+            </a>
+
+        </div>
+
+
+        <!-- HOSPITAL 4 -->
+
+        <div class="card hospital-card">
+
+            <h3>🏥 Joseph Speciality Hospital</h3>
+
+            <p>
+                📍 Perumalpatti / Madurai Road area,
+                Srivilliputhur, Tamil Nadu - 626125
+            </p>
+
+            <p>
+                🏥 Specialty Hospital
+            </p>
+
+            <p>
+                📞 04563-263000
+            </p>
+
+            <p>
+                📍 Srivilliputhur, Tamil Nadu
+            </p>
+
+            <p>
+                ℹ️ Basic hospital information
+            </p>
+
+            <br>
+
+            <a href="hospital-details.html" class="btn">
+                View Hospital
+            </a>
+
+            <a href="appointments.html" class="btn">
+                📅 Book Appointment
+            </a>
+
+        </div>
+
+
+        <!-- HOSPITAL 5 -->
+
+        <div class="card hospital-card">
+
+            <h3>🏥 Sankara Narayanan Hospital</h3>
+
+            <p>
+                📍 Mangapuram,
+                Srivilliputhur, Tamil Nadu - 626125
+            </p>
+
+            <p>
+                🏥 Hospital
+            </p>
+
+            <p>
+                📞 04563-263314
+            </p>
+
+            <p>
+                📍 Mangapuram, Srivilliputhur
+            </p>
+
+            <p>
+                ℹ️ Basic hospital information
+            </p>
+
+            <br>
+
+            <a href="hospital-details.html" class="btn">
+                View Hospital
+            </a>
+
+            <a href="appointments.html" class="btn">
+                📅 Book Appointment
+            </a>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- DEMO DATA INFORMATION -->
+
+<section class="section">
+
+    <div class="card">
+
+        <h2>📌 Hospital Information</h2>
+
+        <p>
+            This website is an academic Community
+            Service Project demonstration.
+        </p>
+
+        <p>
+            Hospital names and basic contact information
+            are displayed for demonstration purposes.
+        </p>
+
+        <p>
+            Doctor profiles, appointment slots and other
+            detailed services should be verified with the
+            respective hospital before being treated as real.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- EMERGENCY INFORMATION -->
+
+<section class="section">
+
+    <div class="card">
+
+        <h2>🚨 Emergency Information</h2>
+
+        <p>
+            This website does not provide emergency
+            medical services.
+        </p>
+
+        <p>
+            For a real medical emergency, contact
+            your local emergency service or visit
+            the nearest emergency department.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>
+        🏥 Smart Hospital Management System
+    </h3>
+
+    <p>
+        Academic Project Demo
+    </p>
+
+    <p>
+        © 2026 Smart Hospital Management System
+    </p>
+
+</footer>
+
+
+<!-- SEARCH FUNCTION -->
